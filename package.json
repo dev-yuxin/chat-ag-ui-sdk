@@ -1,0 +1,43 @@
+{
+  "name": "chat-ag-ui-sdk",
+  "version": "1.0.0",
+  "description": "framework-agnostic chat engine sdk for ag-ui protocol",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "ag-ui",
+    "agent",
+    "chat",
+    "sse",
+    "sdk"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@ag-ui/client": "^1.0.5",
+    "@microsoft/fetch-event-source": "^2.0.1",
+    "rxjs": "7.8.1",
+    "zod": "^3.25.18 || ^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0"
+  }
+}
