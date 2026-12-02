@@ -28,6 +28,15 @@
     "sse",
     "sdk"
   ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dev-yuxin/chat-ag-ui-sdk"
+  },
+  "homepage": "https://github.com/dev-yuxin/chat-ag-ui-sdk",
+  "bugs": {
+    "url": "https://github.com/dev-yuxin/chat-ag-ui-sdk/issues"
+  },
+  "author": "dev-yuxin arctanhx@163.com",
   "license": "MIT",
   "dependencies": {
     "@ag-ui/client": "^1.0.5",
